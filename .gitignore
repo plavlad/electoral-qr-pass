@@ -1,0 +1,30 @@
+# Gradle & Android
+.gradle/
+.kotlin/
+build/
+*/build/
+local.properties
+*.iml
+.cxx/
+captures/
+.navigation/
+
+# Build artifacts & signing keys
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+*.p12
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
